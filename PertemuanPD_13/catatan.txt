@@ -1,0 +1,2 @@
+untuk menghitung naik (bertambah +1)= to
+untuk menghitung turun (berkurang -1)= downto
