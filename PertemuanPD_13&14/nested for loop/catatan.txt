@@ -1,0 +1,7 @@
+perulangan for bersarang (nested for loop) adalah struktur pengulangan di
+mana sebuah perulangan for berada di dalam perulangan for lainnya.
+ Cara Kerja:
+• Perulangan luar (outer loop) berjalan satu kali.
+• Perulangan dalam (inner loop) akan berjalan berulang-ulang sampai
+selesai untuk setiap satu kali iterasi perulangan luar.
+• Proses ini berulang hingga perulangan luar selesai sepenuhnya
